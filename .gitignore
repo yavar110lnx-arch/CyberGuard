@@ -1,5 +1,15 @@
-pycache/
+```gitignore
+__pycache__/
 *.py[cod]
 .env
 .venv/
 venv/
+
+# Private log files
+data/*.log
+data/*.txt
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+```
